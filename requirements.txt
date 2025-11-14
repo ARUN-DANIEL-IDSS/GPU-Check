@@ -1,0 +1,49 @@
+# ----------------------
+# PyTorch (CUDA 12.4)
+# ----------------------
+torch==2.6.0+cu124
+torchvision==0.21.0+cu124
+torchaudio==2.6.0+cu124
+--extra-index-url https://download.pytorch.org/whl/cu124
+
+# ----------------------
+# YOLO + ONNX
+# ----------------------
+ultralytics==8.3.228
+onnx==1.19.1
+onnxruntime-gpu==1.18.1
+
+# PyTorch forces this manually
+sympy==1.13.1
+
+# ----------------------
+# TensorRT + CUDA
+# ----------------------
+tensorrt-cu12==10.1.0
+tensorrt-cu12_libs==10.1.0
+tensorrt-cu12_bindings==10.1.0
+pycuda==2025.1.2
+
+# ----------------------
+# Vision + Maths
+# ----------------------
+opencv-python==4.9.0.80
+pillow==11.3.0
+numpy==1.26.4
+scipy==1.15.3
+
+# ----------------------
+# FastAPI Backend
+# ----------------------
+fastapi==0.121.2
+uvicorn==0.38.0
+websockets==15.0.1
+python-multipart==0.0.20
+
+# ----------------------
+# Utilities
+# ----------------------
+requests==2.32.5
+protobuf==6.33.1
+typing_extensions==4.15.0
+coloredlogs==15.0.1
